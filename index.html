@@ -1,337 +1,242 @@
+
 <!DOCTYPE html>
-<html>
-  <head>
-    <title>Amr Mostafa- Portfolio</title>
-    <link rel="stylesheet" href="./style.css"/>
-    <script src="./script.js"></script>
-  </head>
-  <body>
-    <!-- Navigation Bar -->
-    <nav id="home">
-      <div class="nav-container">
-    
-        <!-- Left: Name & Contact Info -->
-        <div class="left-section">
-          <div class="profile_name">Amr Mostafa</div>
-          <div class="contact-links">
-            <div class="contact_info">
-              <img src="html_finalprojimages/envelope.png" alt="Email Icon"/> amrmos.it@gmail.com
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Amr Mostafa - Computer Science graduate,
+          Data Analytics and Software Development Portfolio">
+
+    <title>Amr Mostafa | Professional Portfolio</title>
+
+    <link rel="stylesheet" href="landing.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+
+        <a href="index.html" class="brand">Amr Mostafa</a>
+
+        <nav class="social-links">
+
+            <a href="https://www.linkedin.com/in/amrmostafait"
+               target="_blank" rel="noopener noreferrer">
+                LinkedIn
+            </a>
+
+            <a href="https://github.com/amrmosit"
+               target="_blank" rel="noopener noreferrer">
+                GitHub
+            </a>
+
+            <a href="https://www.credly.com/users/amr-mostafa.f3eadec9"
+               target="_blank" rel="noopener noreferrer">
+                Credly
+            </a>
+
+            <a href="mailto:amrmos.it@gmail.com">
+                Contact
+            </a>
+
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!-- About Me -->
+        <section class="hero">
+
+            <img src="html_finalprojimages/profile_pic.png"
+                 alt="Amr Mostafa"
+                 class="profile-image">
+
+            <h1>Hi, I'm Amr Mostafa</h1>
+
+            <h2>Computer Science Graduate</h2>
+
+            <p class="intro">
+                Solutions-oriented Computer Science graduate
+                with a passion for software development,
+                data analytics and technology-driven
+                problem-solving.
+            </p>
+
+            <p class="location">
+                Perth, Western Australia
+            </p>
+
+        </section>
+
+        <!-- Education -->
+        <section class="education-section">
+
+            <h2>Education</h2>
+
+            <article class="education-card">
+
+                <div class="degree-label">
+                    Bachelor of Computer Science
+                </div>
+
+                <h3>Charles Sturt University</h3>
+
+                <p class="degree-date">
+                    December 2024 | With Distinction
+                </p>
+
+                <!-- Academic Highlights -->
+                <div class="academic-highlights">
+
+                    <div class="highlight">
+                        <strong>6.42/7.0</strong>
+                        <span>GPA</span>
+                    </div>
+
+                    <div class="highlight">
+                        <strong>24</strong>
+                        <span>Subjects Completed</span>
+                    </div>
+
+                    <div class="highlight">
+                        <strong>3</strong>
+                        <span>Executive Dean's Awards</span>
+                    </div>
+
+                </div>
+
+                <p class="academic-awards">
+                    Executive Dean's Awards: 2020, 2021 and 2022
+                </p>
+
+                <!-- Academic Documents -->
+                <div class="document-links">
+
+                    <a href="html_finalprojimages/Education/computer-science-degree.pdf"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="document-button">
+                        View Degree Certificate
+                    </a>
+
+                    <a href="html_finalprojimages/Education/computer-science-transcript.pdf"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="document-button">
+                        View Academic Transcript
+                    </a>
+
+                </div>
+
+            </article>
+
+            <!-- Chemical Engineering Degree -->
+            <article class="education-card secondary-degree">
+
+                <div class="degree-label">
+                    Bachelor of Chemical Engineering
+                </div>
+
+                <p class="degree-date">2007</p>
+
+            </article>
+
+        </section>
+
+        <!-- Portfolio Pathways -->
+        <section class="portfolio-section">
+
+            <h2>Explore My Portfolio</h2>
+
+            <div class="portfolio-grid">
+
+                <!-- Data Analytics -->
+                <article class="portfolio-card analytics">
+
+                    <div class="card-icon">
+
+                        <svg viewBox="0 0 24 24"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="1.8"
+                             stroke-linecap="round"
+                             stroke-linejoin="round"
+                             aria-hidden="true">
+
+                            <path d="M3 3v18h18"/>
+                            <path d="M7 16v-4"/>
+                            <path d="M12 16V8"/>
+                            <path d="M17 16V4"/>
+
+                        </svg>
+
+                    </div>
+
+                    <h3>Data Analytics & Business Intelligence</h3>
+
+                    <p>
+                        Transforming complex data into meaningful
+                        insights and informed business decisions.
+                    </p>
+
+                    <a href="data-analytics.html"
+                       class="portfolio-button">
+                        Explore Data Analytics &rarr;
+                    </a>
+
+                </article>
+
+                <!-- Software Development -->
+                <article class="portfolio-card software">
+
+                    <div class="card-icon">
+
+                        <svg viewBox="0 0 24 24"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="1.8"
+                             stroke-linecap="round"
+                             stroke-linejoin="round"
+                             aria-hidden="true">
+
+                            <path d="m8 6-6 6 6 6"/>
+                            <path d="m16 6 6 6-6 6"/>
+                            <path d="m14 4-4 16"/>
+
+                        </svg>
+
+                    </div>
+
+                    <h3>Software Development</h3>
+
+                    <p>
+                        Designing and developing reliable,
+                        scalable and user-focused software solutions.
+                    </p>
+
+                    <a href="software-development.html"
+                       class="portfolio-button">
+                        Explore Software Development &rarr;
+                    </a>
+
+                </article>
+
             </div>
-            <div class="contact_info">
-              <img src="html_finalprojimages/phone.png" alt="Phone Icon"/> +61(0)406876049
-            </div>
-            <div class="contact_info">
-              <a href="https://www.linkedin.com/in/amrmostafait" target="_blank">
-                <img src="html_finalprojimages/linkedin.png" alt="LinkedIn Icon"/> LinkedIn
-              </a>
-            </div>
-            <div class="contact_info">
-              <a href="https://www.credly.com/users/amr-mostafa.f3eadec9" target="_blank">
-                <img src="html_finalprojimages/credly.png" alt="Credly Icon"/> Credly
-              </a>
-            </div>
-            <div class="contact_info">
-              <a href="https://github.com/amrmosit" target="_blank">
-                <img src="html_finalprojimages/github.png" alt="GitHub Icon"/> GitHub
-              </a>
-            </div>
-          </div>
-        </div>
-    
-        <!-- Right: Navigation Menu -->
-        <div class="right-section">
-          <a class="topmenu" href="#about-me">About Me</a>
-          <a class="topmenu" href="#skills">Skills</a>
-          <a class="topmenu" href="#projects">Projects</a>
-          <a class="topmenu" href="#recommendation">Recommendation</a>
-        </div>
-    
-      </div>
-    </nav>
 
-    <!-- About Me -->
-    <section id="about-me" class="container">
-      <div>
-        <img src="html_finalprojimages/profile_pic.png" class="profile_image" alt="profile pic"/>
-      </div>
+        </section>
 
-      <div>
-          <h1>
-            Hi, I'm Amr Mostafa! <img src="html_finalprojimages/waving-hand.png" width="60px" alt="hi gesture"/>
-          </h1>
-          <p style="color: black">
-            Highly motivated and solutions-oriented Computer Science graduate; Dec 2024, with an engineering background, bringing a strong academic foundation and hands-on experience in full-stack software development. Proven ability to design and implement scalable applications, demonstrated through successful project leadership and repeated academic recognition. Adept in multiple programming languages, cloud platforms, and software engineering principles. Having transitioned from engineering into software development driven by genuine passion, I am seeking junior software development roles where I can apply my technical skills and contribute to impactful solutions.
-          </p>
-      </div>
-    </section>
-    <!-- Rectangle showing certificates -->
-    <section id="rectangle-gallery" class="container">
-      <h2>Certificates</h2>
-      <div class="gallery-container">
-        <button class="nav-button prev">◀</button>
-    
-        <!-- Group image and counter together -->
-        <div style="display: flex; flex-direction: column; align-items: center;">
-          <div class="rectangle" id="image-display"></div>
-          <div id="image-counter" style="text-align: center; margin-top: 10px; font-weight: bold;"></div>
-        </div>
-    
-        <button class="nav-button next">▶</button>
-      </div>
-    </section>
+    </main>
 
-    <!-- Education Section -->
-    <section id="education" class="container">
-      <h2>Education</h2>
-      <div class="education-certificate">
-        <img src="html_finalprojimages/Certificates/Testamur-1.png" alt="Graduation Certificate">
-      </div>
-    </section>
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Amr Mostafa | Perth, Australia</p>
+    </footer>
 
+</body>
 
-    <!-- Skills -->
-     <section id="skills">
-    <h2>Skills</h2>
-    <div class="skills-wrapper">
-
-      <div class="skill-circle">
-        <div class="circle-title">Programming languages</div>
-        <div class="skill-popup">
-          <div class="skill"><img src="html_finalprojimages/python.png" alt="Python"><h6>Python</h6></div>
-          <div class="skill"><img src="html_finalprojimages/csharp.png" alt="C#"><h6>C#</h6></div>
-          <div class="skill"><img src="html_finalprojimages/java.png" alt="Java"><h6>Java</h6></div>
-          <div class="skill"><img src="html_finalprojimages/js.jpeg" alt="JavaScript"><h6>JavaScript</h6></div>
-          <div class="skill"><img src="html_finalprojimages/html5.png" alt="html"><h6>HTML</h6></div>
-          <div class="skill"><img src="html_finalprojimages/CSS3.png" alt="ccs"><h6>CSS</h6></div>
-          <div class="skill"><img src="html_finalprojimages/sql.png" alt="sql"><h6>SQL</h6></div>
-          <div class="skill"><img src="html_finalprojimages/xml.png" alt="xml"><h6>XML</h6></div>
-        </div>
-      </div>
-
-      <div class="skill-circle">
-        <div class="circle-title">Web Dev</div>
-        <div class="skill-popup">
-          <div class="skill"><img src="html_finalprojimages/react.png" alt="React.js"><h6>React.js</h6></div>
-          <div class="skill"><img src="html_finalprojimages/node.png" alt="Node.js"><h6>Node.js</h6></div>
-          <div class="skill"><img src="html_finalprojimages/express.png" alt="express"><h6>Express</h6></div>
-          <div class="skill"><img src="html_finalprojimages/flask.png" alt="flask"><h6>Flask</h6></div>
-          <div class="skill"><img src="html_finalprojimages/django.png" alt="Django"><h6>Django</h6></div>
-          <div class="skill"><img src="html_finalprojimages/dotnet.png" alt=".NET"><h6>.NET</h6></div>
-          <div class="skill"><img src="html_finalprojimages/aspnetcore.png" alt="ASP.NET Core"><h6>ASP.NET Core</h6></div>
-          <div class="skill"><img src="html_finalprojimages/wix.png" alt="wix"><h6>Wix</h6></div>
-          <div class="skill"><img src="html_finalprojimages/wordpress.png" alt="wordpress"><h6>WordpPess</h6></div>
-          <div class="skill"><img src="html_finalprojimages/figma.png" alt="figma"><h6>Figma</h6></div>
-          <div class="skill"><img src="html_finalprojimages/balsamiq.png" alt="balsamiq"><h6>Balsamiq</h6></div>
-        </div>
-      </div>
-
-      <div class="skill-circle">
-        <div class="circle-title">Databases & ORM</div>
-        <div class="skill-popup">
-          <div class="skill"><img src="html_finalprojimages/mysql.png" alt="MySQL"><h6>MySQL</h6></div>
-          <div class="skill"><img src="html_finalprojimages/sqlite.png" alt="sqlite"><h6>SQLite</h6></div>
-          <div class="skill"><img src="html_finalprojimages/postgresql.png" alt="postgresql"><h6>PostgreSQL</h6></div>
-          <div class="skill"><img src="html_finalprojimages/mongodb.png" alt="MongoDB"><h6>MongoDB</h6></div>
-          <div class="skill"><img src="html_finalprojimages/sqlalchemy.png" alt="sqlalchemy"><h6>SQLAlchemy</h6></div>
-        </div>
-      </div>
-
-      <div class="skill-circle">
-        <div class="circle-title">Version Control</div>
-        <div class="skill-popup">
-          <div class="skill"><img src="html_finalprojimages/git.png" alt="Git"><h6>Git</h6></div>
-          <div class="skill"><img src="html_finalprojimages/github.png" alt="GitHub"><h6>GitHub</h6></div>
-        </div>
-      </div>
-
-      <div class="skill-circle">
-        <div class="circle-title">APIs & Integration</div>
-        <div class="skill-popup">
-          <div class="skill"><img src="html_finalprojimages/restful.png" alt="restful"><h6>RESTful APIs</h6></div>
-          <div class="skill"><img src="html_finalprojimages/postman.png" alt="postman"><h6>Postman</h6></div>
-          <div class="skill"><img src="html_finalprojimages/openapi.png" alt="OpenAPI"><h6>OpenAPI</h6></div>
-        </div>
-      </div>
-
-      <!-- Cloud & DevOps -->
-      <div class="skill-circle">
-        <div class="circle-title">Cloud & DevOps</div>
-        <div class="skill-popup">
-          <div class="skill"><img src="html_finalprojimages/docker.png" alt="Docker"><h6>Docker</h6></div>
-          <div class="skill"><img src="html_finalprojimages/kubernetes.png" alt="Kubernetes"><h6>Kubernetes</h6></div>
-          <div class="skill"><img src="html_finalprojimages/openshift.png" alt="OpenShift"><h6>OpenShift</h6></div>
-          <div class="skill"><img src="html_finalprojimages/microservices.png" alt="Microservices"><h6>Microservices</h6></div>
-        </div>
-      </div>
-
-      <!-- Data Analysis & Visualization -->
-      <div class="skill-circle">
-        <div class="circle-title">Data Analysis & Visualizations</div>
-        <div class="skill-popup">
-          <div class="skill"><img src="html_finalprojimages/pandas.png" alt="pandas"><h6>Pandas</h6></div>
-          <div class="skill"><img src="html_finalprojimages/numpy.png" alt="numpy"><h6>NumPy</h6></div>
-          <div class="skill"><img src="html_finalprojimages/r.png" alt="r"><h6>R</h6></div>
-          <div class="skill"><img src="html_finalprojimages/tableau.png" alt="tableau"><h6>Tableau</h6></div>
-          <div class="skill"><img src="html_finalprojimages/jupyter.png" alt="jupyter"><h6>Jupyter Notebook</h6></div>
-          <div class="skill"><img src="html_finalprojimages/bigquery.png" alt="BigQuery"><h6>Google BigQuery</h6></div>
-          <div class="skill"><img src="html_finalprojimages/spreadsheets.png" alt="spreadsheets"><h6>Spreadsheets</h6></div>
-          <div class="skill"><img src="html_finalprojimages/kaggle.png" alt="kaggle"><h6>Kaggle</h6></div>
-        </div>
-      </div>
-
-    </div>
-    </section>
-    
-    <section id="projects">
-      <h2 class="section-title">Full-Stack Projects</h2>
-      <div class="projects-container">
-       <!-- full stack Car dealerships reviews-->
-       <div class="project-card">
-        <h3> 🚗 Car Dealerships Reviews Portal</h3>
-        <p><strong>Type:</strong> Full Stack Web Application (Microservices Architecture)</p>
-        <p><strong>Tech Stack:</strong> Django, React.js, Node.js, Express, MongoDB, SQLite, Docker, Kubernetes, IBM Cloud Code Engine</p>
-        <ul>
-          <li>User authentication via Django</li>
-          <li>Separate microservices for dealers/reviews and sentiment analysis</li>
-          <li>Dockerized architecture with CI/CD and Kubernetes deployment</li>
-        </ul>
-        <h4>📦 Docker Images</h4>
-        <p>Click on readme link for more details on how to deploy.
-        <ul>
-          <li><a href="https://hub.docker.com/r/amrmos/dealerships-django-app" target="_blank"><small>dealerships-django-app:1.0</small></a></li>
-          <li><a href="https://hub.docker.com/r/amrmos/dealerships-backend" target="_blank"><small>dealerships-backend:1.0</small></a></li> 
-          <li><a href="https://hub.docker.com/r/amrmos/dealerships-database" target="_blank"><small>dealerships-database:1.0</small></a></li>
-          <li><a href="https://hub.docker.com/r/amrmos/dealerships-microservice" target="_blank"><small>dealerships-microservice:1.0</small></a></li>
-        </ul>
-        <p>
-          <a href="https://github.com/amrmosit/fullstack_developer_capstone.git" target="_blank">GitHub Repo</a> | 
-          <a href="https://github.com/amrmosit/fullstack_developer_capstone/blob/main/README.md" target="_blank">readme</a>
-        </p>
-       </div>
-        
-      
-      
-        <div class="project-card">
-          <!-- VTCA Project-->
-          <h3>🏏 VTCA Web Development Project</h3>
-          <p><strong>Type:</strong> CMS: Full Stack Web Application</p>
-          <p><strong>Tech Stack:</strong> Wix, JavaScript, Email Notifications, Role Management</p>
-          <ul>
-            <li>Designed and developed a responsive website for the Victorian Turf Cricket Association (VTCA) using Wix platform</li>
-            <li>Implemented secure member login and role-based access control for administrators and club representatives</li>
-            <li>Enabled automated email notifications and file uploads for streamlined report submissions</li>
-            <li>Developed a user-friendly admin dashboard and ensured mobile responsiveness and cross-browser compatibility</li>
-          </ul>
-          <p>
-            <a href="https://github.com/amrmosit/WebDevelopment-FinalProject.git" target="_blank">GitHub Repo</a> |
-            <a href="https://www.thischemist.com/" target="_blank">Live Demo</a>
-          </p>
-        </div>
-
-  
-       
-
-      </div>
-    </section>
-    <section id="projects">
-      <h2 class="section-title">Projects</h2>
-    
-      <div class="projects-container">
-
-        <!-- e-shopping Application-->
-        <div class="project-card">
-          <h3> 🛒 E-Shopping Application</h3>
-          <p><strong>Tech Stack:</strong> React.js, Redux, GitHub Pages, CSS</p>
-          <ul>
-            <li>Developed an online plant shopping application with product catalog browsing, dynamic shopping cart, and checkout functionality.</li>
-            <li>Utilized React.js for building interactive UI components and Redux for state management across the application.</li>
-            <li>Integrated a responsive design with CSS for a seamless user experience across devices.</li>
-            <li>Deployed the project using GitHub Pages for easy access and demo.</li>
-          </ul>
-          <p>
-            <a href="https://github.com/amrmosit/e-plantShopping.git " target="_blank" >GitHub Repo</a> |
-            <a href=" https://amrmosit.github.io/e-plantShopping/" target="_blank">Live Demo</a>
-          </p>
-        </div>
-        <!-- Book review Application (Backend)-->
-
-        <div class="project-card">
-          <h3>📚 Book Review Application (Backend Project)</h3>
-          <p><strong>Tech Stack:</strong> Node.js, Express.js, JWT, REST APIs, Postman, Session Authentication</p>
-          <ul>
-            <li>Built a secure book review API with full CRUD and user authentication.</li>
-            <li><strong>JWT Authentication:</strong> Used session-based JWT tokens for protected route access.</li>
-            <li><strong>RESTful APIs:</strong> Developed and tested endpoints with Express.js, Postman, and curl.</li>
-            <li><strong>Efficient Data Handling:</strong> Applied async/await with Axios for modern JS workflows.</li>
-            <li><strong>Modular Structure:</strong> Organized routes into <code>auth_users.js</code>, <code>general.js</code>, and <code>booksdb.js</code>.</li>
-          </ul>
-          <p>
-            <a href="https://github.com/amrmosit/expressBookReviewsServerSideApp.git" target="_blank">GitHub Repo</a>
-          </p>
-        </div>
-        <!-- customer360 Application-->
-
-        <div class="project-card">
-          <h3>💬Customer360 Web Application</h3>
-          <p><strong>Tech Stack:</strong> Python, Django, SQLite, HTML/CSS</p>
-          <p><strong>Description:</strong> Developed a Django-based customer management system that allows users to capture and track communication records...</p>
-          <ul>
-            <li>Designed and implemented Django models, views, and templates</li>
-            <li>Set up Django project settings for production simulation</li>
-            <li>Created a professional interface to view communications</li>
-          </ul>
-          <a href="https://github.com/amrmosit/customer360.git" target="_blank">GitHub Repo</a>
-        </div>
-    
-        <div class="project-card">
-          <h3>🎓Online Course Assessment Feature</h3>
-          <p><strong>Tech Stack:</strong> Python, Django, SQLite, HTML/CSS</p>
-          <p><strong>Description:</strong> Designed and implemented a full course assessment system within an existing Django platform...</p>
-          <ul>
-            <li>Defined Django models for Question, Choice, and Submission</li>
-            <li>Integrated exam and submission in templates</li>
-            <li>Built logic for evaluating answers</li>
-          </ul>
-          <a href="https://github.com/amrmosit/PythonDjango-cloud-app-with-database.git " target="_blank">GitHub Repo</a>
-        </div>
-      </div>
-    </section>
-  
-    <!-- Recommendations -->
-    <section id="recommendation">
-      <h2>Recommendations</h2>
-      <div style="clear:both;"></div>
-      <div class="all_recommendations" id="all_recommendations">
-
-      </div>
-    </section>
-
-    <!-- Recommendation Form -->
-    <section id="contact">
-      <div class="flex_center">
-        <fieldset>
-          <legend class="introduction">Leave a Recommendation <h6 style="color: red">(No entry will be saved for future reference)<h5></legend>          
-          <input type="text" placeholder="Name (Optional)"> <br/>
-          <textarea id="new_recommendation" cols="500" rows="10" placeholder="Message"></textarea>
-          <div class="flex_center">
-            <button id="recommend_btn" onclick="addRecommendation()">Submit</button>
-          </div>
-        </fieldset>
-      </div>
-    </section>
-
-    <div class="iconbutton">
-      <a href="#home">
-        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="white" width="63px">
-          <path stroke-linecap="round" stroke-linejoin="round" d="M15 11.25l-3-3m0 0l-3 3m3-3v7.5M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-        </svg>
-      </a>
-    </div>
-
-    <div class="popup" id="popup" class="flex_center">
-      <img src="html_finalprojimages/checkmark--outline.svg"/>
-      <h3>Recommendation is added! Thanks </h3>
-      <button onclick="showPopup(false)">Ok</button>
-    </div>
-  </body>
 </html>
